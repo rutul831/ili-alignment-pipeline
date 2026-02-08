@@ -1,56 +1,10 @@
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual environments
-venv/
-ENV/
-env/
-.venv/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Data files (optional - remove if you want to include sample data)
 *.xlsx
 *.csv
-
-# OS files
 .DS_Store
-Thumbs.db
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Local config
-.env
-*.local
-
-# Test/Coverage
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Gemini agent files
+.venv/
+venv/
 .gemini/
+.pytest_cache/
+*.egg-info/
