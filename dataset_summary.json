@@ -1,0 +1,905 @@
+{
+  "2007": {
+    "shape": [
+      2446,
+      15
+    ],
+    "columns": {
+      "J. no.": {
+        "dtype": "float64",
+        "missing_count": 835,
+        "missing_pct": 0.3413736713000818,
+        "mean": 8060.0,
+        "std": 4651.999570077366,
+        "min": 10.0,
+        "max": 16110.0
+      },
+      "J. len [ft]": {
+        "dtype": "float64",
+        "missing_count": 836,
+        "missing_pct": 0.3417825020441537,
+        "mean": 35.538658385093164,
+        "std": 9.538936859473342,
+        "min": 2.98,
+        "max": 40.28
+      },
+      "t [in]": {
+        "dtype": "float64",
+        "missing_count": 122,
+        "missing_pct": 0.04987735077677841,
+        "mean": 0.3496381239242684,
+        "std": 0.03129662195734114,
+        "min": 0.344,
+        "max": 0.988
+      },
+      "to u/s w. [ft]": {
+        "dtype": "float64",
+        "missing_count": 1735,
+        "missing_pct": 0.7093213409648406,
+        "mean": -19.090787623066102,
+        "std": 13.993927825971323,
+        "min": -40.11,
+        "max": -0.01
+      },
+      "log dist. [ft]": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 26735.49347914963,
+        "std": 17641.210859559844,
+        "min": -27.82,
+        "max": 57266.64
+      },
+      "Height [ft]": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 780.238414268193,
+        "std": 82.25715620060848,
+        "min": 651.0226,
+        "max": 971.9483
+      },
+      "event": {
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "n_unique": 19,
+        "sample_values": [
+          "Area Start Launcher",
+          "Support",
+          "Tap",
+          "Flange",
+          "Valve"
+        ]
+      },
+      "depth [%]": {
+        "dtype": "float64",
+        "missing_count": 1735,
+        "missing_pct": 0.7093213409648406,
+        "mean": 16.0,
+        "std": 8.02443451563876,
+        "min": 10.0,
+        "max": 67.0
+      },
+      "ID Reduction [%]": {
+        "dtype": "float64",
+        "missing_count": 2446,
+        "missing_pct": 1.0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "length [in]": {
+        "dtype": "float64",
+        "missing_count": 1735,
+        "missing_pct": 0.7093213409648406,
+        "mean": 3.5007172995780587,
+        "std": 4.240987483696376,
+        "min": 0.35,
+        "max": 44.24
+      },
+      "width [in]": {
+        "dtype": "float64",
+        "missing_count": 1735,
+        "missing_pct": 0.7093213409648406,
+        "mean": 4.653966244725738,
+        "std": 5.368837025586611,
+        "min": 0.55,
+        "max": 42.81
+      },
+      "P2 Burst / MOP": {
+        "dtype": "float64",
+        "missing_count": 2308,
+        "missing_pct": 0.9435813573180704,
+        "mean": 1.7253623188405798,
+        "std": 0.13358700612261176,
+        "min": 1.08,
+        "max": 1.88
+      },
+      "o'clock": {
+        "dtype": "object",
+        "missing_count": 1708,
+        "missing_pct": 0.6982829108748978,
+        "n_unique": 428,
+        "sample_values": [
+          "06:00:00",
+          "09:00:00",
+          "12:00:00",
+          "09:04:00",
+          "05:50:00"
+        ]
+      },
+      "internal": {
+        "dtype": "str",
+        "missing_count": 1823,
+        "missing_pct": 0.7452984464431726,
+        "n_unique": 2,
+        "sample_values": [
+          "NO",
+          "YES"
+        ]
+      },
+      "comment": {
+        "dtype": "str",
+        "missing_count": 2209,
+        "missing_pct": 0.9031071136549469,
+        "n_unique": 93,
+        "sample_values": [
+          "Strap",
+          "5.1D - 32° - Over",
+          "0.344\"",
+          "ROSEN",
+          "0.500\""
+        ]
+      }
+    },
+    "memory_usage_mb": 0.599
+  },
+  "2015": {
+    "shape": [
+      3678,
+      34
+    ],
+    "columns": {
+      "J. no.": {
+        "dtype": "float64",
+        "missing_count": 8,
+        "missing_pct": 0.002175095160413268,
+        "mean": 9233.912945504087,
+        "std": 4112.898354273449,
+        "min": 0.01,
+        "max": 16110.0
+      },
+      "J. len [ft]": {
+        "dtype": "float64",
+        "missing_count": 2067,
+        "missing_pct": 0.5619902120717781,
+        "mean": 35.558094351334574,
+        "std": 9.640319337306922,
+        "min": 2.87,
+        "max": 40.71
+      },
+      "Wt [in]": {
+        "dtype": "float64",
+        "missing_count": 291,
+        "missing_pct": 0.07911908646003263,
+        "mean": 0.3490203720106288,
+        "std": 0.027535390932207703,
+        "min": 0.344,
+        "max": 0.5
+      },
+      "to u/s w. [ft]": {
+        "dtype": "float64",
+        "missing_count": 1903,
+        "missing_pct": 0.5174007612833061,
+        "mean": -19.630591549295776,
+        "std": 13.499911371350336,
+        "min": -40.11,
+        "max": 0.0
+      },
+      "to d/s w. [ft]": {
+        "dtype": "float64",
+        "missing_count": 1903,
+        "missing_pct": 0.5174007612833061,
+        "mean": 18.011588732394365,
+        "std": 13.3451948147917,
+        "min": 0.0,
+        "max": 40.65
+      },
+      "Log Dist. [ft]": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 33132.75075584556,
+        "std": 14859.597091910971,
+        "min": -14.6,
+        "max": 57340.0
+      },
+      "Event Description": {
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "n_unique": 28,
+        "sample_values": [
+          "Area Start Launcher",
+          "Tap",
+          "Valve",
+          "Tee",
+          "Bend"
+        ]
+      },
+      "ID/OD": {
+        "dtype": "str",
+        "missing_count": 1931,
+        "missing_pct": 0.5250135943447526,
+        "n_unique": 1,
+        "sample_values": [
+          "External"
+        ]
+      },
+      "Depth [%]": {
+        "dtype": "float64",
+        "missing_count": 1910,
+        "missing_pct": 0.5193039695486678,
+        "mean": 18.269796380090497,
+        "std": 10.243727831732146,
+        "min": 10.0,
+        "max": 85.0
+      },
+      "Depth [in]": {
+        "dtype": "float64",
+        "missing_count": 1910,
+        "missing_pct": 0.5193039695486678,
+        "mean": 0.06320871040723983,
+        "std": 0.03552503748830399,
+        "min": 0.034,
+        "max": 0.292
+      },
+      "OD Reduction [%]": {
+        "dtype": "float64",
+        "missing_count": 3672,
+        "missing_pct": 0.99836867862969,
+        "mean": 1.4166666666666667,
+        "std": 0.3250640962435973,
+        "min": 1.0,
+        "max": 1.8
+      },
+      "OD Reduction [in]": {
+        "dtype": "float64",
+        "missing_count": 3672,
+        "missing_pct": 0.99836867862969,
+        "mean": 0.34,
+        "std": 0.07801538309846336,
+        "min": 0.24,
+        "max": 0.432
+      },
+      "Length [in]": {
+        "dtype": "float64",
+        "missing_count": 1904,
+        "missing_pct": 0.5176726481783578,
+        "mean": 1.0693799323562572,
+        "std": 1.0566516724385695,
+        "min": 0.32,
+        "max": 27.54
+      },
+      "Width [in]": {
+        "dtype": "float64",
+        "missing_count": 1904,
+        "missing_pct": 0.5176726481783578,
+        "mean": 1.8139233370913188,
+        "std": 1.4880948300124879,
+        "min": 0.59,
+        "max": 18.14
+      },
+      "O'clock": {
+        "dtype": "object",
+        "missing_count": 1784,
+        "missing_pct": 0.4850462207721588,
+        "n_unique": 592,
+        "sample_values": [
+          "09:00:00",
+          "12:00:00",
+          "09:26:00",
+          "01:38:00",
+          "02:58:00"
+        ]
+      },
+      "Comments": {
+        "dtype": "str",
+        "missing_count": 3035,
+        "missing_pct": 0.8251767264817835,
+        "n_unique": 162,
+        "sample_values": [
+          "6.2D -  31° - Over",
+          "ROSEN",
+          "LAUNCHER VALVE 22'6\" D/S OF DOOR",
+          "5.5D -  42° - Sag",
+          "5.7D -  53° - Right"
+        ]
+      },
+      "Anomalies per Joint": {
+        "dtype": "float64",
+        "missing_count": 3386,
+        "missing_pct": 0.9206090266449157,
+        "mean": 6.078767123287672,
+        "std": 12.27872022224212,
+        "min": 1.0,
+        "max": 131.0
+      },
+      "Tool Velocity [ft/s]": {
+        "dtype": "float64",
+        "missing_count": 291,
+        "missing_pct": 0.07911908646003263,
+        "mean": 0.7506643046944198,
+        "std": 0.1408207371453884,
+        "min": 0.7,
+        "max": 3.9
+      },
+      "Elevation [ft]": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 170.0389450788472,
+        "std": 121.98525775664717,
+        "min": 4.52,
+        "max": 818.01
+      },
+      "Seam Position (TFI)": {
+        "dtype": "float64",
+        "missing_count": 3678,
+        "missing_pct": 1.0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "Tool   (TFI)": {
+        "dtype": "str",
+        "missing_count": 2025,
+        "missing_pct": 0.5505709624796085,
+        "n_unique": 1,
+        "sample_values": [
+          "MFL-A/XT"
+        ]
+      },
+      "Seam Anomaly  (TFI)": {
+        "dtype": "float64",
+        "missing_count": 3678,
+        "missing_pct": 1.0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "MOP [PSI]": {
+        "dtype": "float64",
+        "missing_count": 291,
+        "missing_pct": 0.07911908646003263,
+        "mean": 1160.0,
+        "std": 0.0,
+        "min": 1160.0,
+        "max": 1160.0
+      },
+      "SMYS [PSI]": {
+        "dtype": "float64",
+        "missing_count": 291,
+        "missing_pct": 0.07911908646003263,
+        "mean": 64839.090640684975,
+        "std": 882.544581160503,
+        "min": 60000.0,
+        "max": 65000.0
+      },
+      "Seam Type": {
+        "dtype": "float64",
+        "missing_count": 3678,
+        "missing_pct": 1.0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "Pdesign [PSI]": {
+        "dtype": "float64",
+        "missing_count": 291,
+        "missing_pct": 0.07911908646003263,
+        "mean": 1356.7392973132567,
+        "std": 80.84108363430208,
+        "min": 1342.0,
+        "max": 1800.0
+      },
+      "B31G Psafe [PSI]": {
+        "dtype": "float64",
+        "missing_count": 2541,
+        "missing_pct": 0.6908646003262643,
+        "mean": 1468.0165699208442,
+        "std": 66.5733405952633,
+        "min": 1207.22,
+        "max": 1977.87
+      },
+      "B31G Pburst [PSI]": {
+        "dtype": "float64",
+        "missing_count": 2541,
+        "missing_pct": 0.6908646003262643,
+        "mean": 2038.3170976253298,
+        "std": 92.53013263019656,
+        "min": 1676.19,
+        "max": 2747.05
+      },
+      "Mod B31G Psafe [PSI]": {
+        "dtype": "float64",
+        "missing_count": 3177,
+        "missing_pct": 0.863784665579119,
+        "mean": 1522.9145708582832,
+        "std": 66.5492438609596,
+        "min": 1198.93,
+        "max": 2086.11
+      },
+      "Mod B31G Pburst [PSI]": {
+        "dtype": "float64",
+        "missing_count": 3177,
+        "missing_pct": 0.863784665579119,
+        "mean": 2114.536906187625,
+        "std": 92.46878873981849,
+        "min": 1664.69,
+        "max": 2897.37
+      },
+      "Effective Area Psafe [PSI]": {
+        "dtype": "float64",
+        "missing_count": 3177,
+        "missing_pct": 0.863784665579119,
+        "mean": 1529.4514171656685,
+        "std": 58.57598746404216,
+        "min": 1361.58,
+        "max": 2087.25
+      },
+      "Effective Area Pburst [PSI]": {
+        "dtype": "float64",
+        "missing_count": 3177,
+        "missing_pct": 0.863784665579119,
+        "mean": 2123.613393213573,
+        "std": 81.40726851370873,
+        "min": 1890.52,
+        "max": 2898.96
+      },
+      "ERF": {
+        "dtype": "float64",
+        "missing_count": 3177,
+        "missing_pct": 0.863784665579119,
+        "mean": 0.7624750499001997,
+        "std": 0.030519860357601656,
+        "min": 0.56,
+        "max": 0.97
+      },
+      "RPR": {
+        "dtype": "float64",
+        "missing_count": 3177,
+        "missing_pct": 0.863784665579119,
+        "mean": 1.8231936127744512,
+        "std": 0.07994610959341147,
+        "min": 1.44,
+        "max": 2.5
+      }
+    },
+    "memory_usage_mb": 1.6
+  },
+  "2022": {
+    "shape": [
+      5233,
+      43
+    ],
+    "columns": {
+      "Joint Number": {
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 8768.452512898912,
+        "std": 4675.882484952209,
+        "min": 5.0,
+        "max": 16120.0
+      },
+      "Joint Length [ft]": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_pct": 0.00019109497420217848,
+        "mean": 36.470513570336394,
+        "std": 8.65387424512275,
+        "min": 2.395,
+        "max": 41.093
+      },
+      "WT [in]": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 0.3492765144276705,
+        "std": 0.028203663805765507,
+        "min": 0.344,
+        "max": 0.5
+      },
+      "Distance to U/S GW \n[ft]": {
+        "dtype": "float64",
+        "missing_count": 2259,
+        "missing_pct": 0.4316835467227212,
+        "mean": 18.846861466039005,
+        "std": 12.751262952782113,
+        "min": 0.0,
+        "max": 40.469
+      },
+      "Distance to D/S GW \n[ft]": {
+        "dtype": "float64",
+        "missing_count": 2259,
+        "missing_pct": 0.4316835467227212,
+        "mean": 18.769879623402822,
+        "std": 12.719695502991987,
+        "min": 0.013,
+        "max": 40.312
+      },
+      "ILI Wheel Count \n[ft.]": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 31568.650086566024,
+        "std": 16884.20760682091,
+        "min": -2.5,
+        "max": 57444.678
+      },
+      "Event Description": {
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "n_unique": 26,
+        "sample_values": [
+          "Girth Weld",
+          "Tap",
+          "Valve",
+          "Tee",
+          "Bend"
+        ]
+      },
+      "ID/OD": {
+        "dtype": "str",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "n_unique": 2,
+        "sample_values": [
+          "External",
+          "Internal"
+        ]
+      },
+      "Metal Loss Depth \n[%]": {
+        "dtype": "float64",
+        "missing_count": 2595,
+        "missing_pct": 0.4958914580546532,
+        "mean": 19.713419257012887,
+        "std": 8.70890523095136,
+        "min": 10.0,
+        "max": 79.0
+      },
+      "Metal Loss Depth \n[in]": {
+        "dtype": "float64",
+        "missing_count": 2595,
+        "missing_pct": 0.4958914580546532,
+        "mean": 0.0678347232752085,
+        "std": 0.030254789228705815,
+        "min": 0.034,
+        "max": 0.272
+      },
+      "Metal Loss Depth + Tolerance\n[%]": {
+        "dtype": "float64",
+        "missing_count": 2670,
+        "missing_pct": 0.5102235811198166,
+        "mean": 34.56340226297308,
+        "std": 8.54858108326666,
+        "min": 25.0,
+        "max": 94.0
+      },
+      "Dimension Classification": {
+        "dtype": "str",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "n_unique": 6,
+        "sample_values": [
+          "GENE",
+          "CIGR",
+          "AXGR",
+          "PITT",
+          "AXSL"
+        ]
+      },
+      "Metal Loss Depth Tolerance [%] \n(includes seamless and HAZ and modified specs)": {
+        "dtype": "float64",
+        "missing_count": 2671,
+        "missing_pct": 0.5104146760940187,
+        "mean": 19.902419984387198,
+        "std": 1.2459391274424265,
+        "min": 15.0,
+        "max": 30.0
+      },
+      "Dent Depth\n [%]": {
+        "dtype": "float64",
+        "missing_count": 5227,
+        "missing_pct": 0.9988534301547869,
+        "mean": 1.4166666666666667,
+        "std": 0.3250640962435973,
+        "min": 1.0,
+        "max": 1.8
+      },
+      "Dent Depth\n [in]": {
+        "dtype": "float64",
+        "missing_count": 5227,
+        "missing_pct": 0.9988534301547869,
+        "mean": 0.3399999999999999,
+        "std": 0.07801538309846334,
+        "min": 0.24,
+        "max": 0.432
+      },
+      "Is any part of the dent affecting the top of the pipe? \n[Y/N]": {
+        "dtype": "str",
+        "missing_count": 5225,
+        "missing_pct": 0.9984712402063826,
+        "n_unique": 1,
+        "sample_values": [
+          "N"
+        ]
+      },
+      "Length [in]": {
+        "dtype": "float64",
+        "missing_count": 2261,
+        "missing_pct": 0.4320657366711255,
+        "mean": 6.065514804845222,
+        "std": 6.54082509852449,
+        "min": 0.2,
+        "max": 97.1
+      },
+      "Width [in]": {
+        "dtype": "float64",
+        "missing_count": 2591,
+        "missing_pct": 0.49512707815784446,
+        "mean": 3.0533573050719154,
+        "std": 2.53104822544723,
+        "min": 0.2,
+        "max": 28.1
+      },
+      "O'clock\n[hh:mm]": {
+        "dtype": "object",
+        "missing_count": 2224,
+        "missing_pct": 0.42499522262564493,
+        "n_unique": 698,
+        "sample_values": [
+          "09:00:00",
+          "12:00:00",
+          "05:00:00",
+          "06:00:00",
+          "05:42:00"
+        ]
+      },
+      "Comments": {
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "n_unique": 291,
+        "sample_values": [
+          "GIRTH WELD - ERW START",
+          "1.5 IN OFFTAKE-WELDOLET",
+          "MOV-0109C LAUNCHER",
+          "GIRTH WELD",
+          "24 IN OFFTAKE-FORGED-TEE"
+        ]
+      },
+      "Anomalies per Joint": {
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 12.883814255685076,
+        "std": 20.651577302513736,
+        "min": 0.0,
+        "max": 94.0
+      },
+      "Was anomaly sizing reviewed by analyst? \n[Y/N]": {
+        "dtype": "str",
+        "missing_count": 2259,
+        "missing_pct": 0.4316835467227212,
+        "n_unique": 2,
+        "sample_values": [
+          "N",
+          "Y"
+        ]
+      },
+      "Was anomaly sizing/dimensions manually changed? \n[Y/N]": {
+        "dtype": "str",
+        "missing_count": 2259,
+        "missing_pct": 0.4316835467227212,
+        "n_unique": 2,
+        "sample_values": [
+          "N",
+          "Y"
+        ]
+      },
+      "Magnetization Level \n[kA/m] for MFL survey \nor \nActual WT [in] for UT Survey": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 5.908102426906172,
+        "std": 0.33085067156763376,
+        "min": 4.14,
+        "max": 5.97
+      },
+      "Elevation [ft]": {
+        "dtype": "float64",
+        "missing_count": 11,
+        "missing_pct": 0.0021020447162239633,
+        "mean": 192.82639812332437,
+        "std": 148.84318298699964,
+        "min": 5.768,
+        "max": 817.942
+      },
+      "Seam Position\n[hh:mm]": {
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "n_unique": 171,
+        "sample_values": [
+          "UNKN",
+          "08:28",
+          "09:24",
+          "08:24",
+          "12:20"
+        ]
+      },
+      "Distance To Seam Weld \n[in]": {
+        "dtype": "float64",
+        "missing_count": 2711,
+        "missing_pct": 0.5180584750621059,
+        "mean": 18.01486360031721,
+        "std": 12.284887173545824,
+        "min": 0.0,
+        "max": 37.699
+      },
+      "Tool": {
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "n_unique": 1,
+        "sample_values": [
+          "CMFL"
+        ]
+      },
+      "Evaluation Pressure [PSI]": {
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 1025.0,
+        "std": 0.0,
+        "min": 1025.0,
+        "max": 1025.0
+      },
+      "SMYS [PSI]": {
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 64830.88094783107,
+        "std": 903.963583518125,
+        "min": 60000.0,
+        "max": 65000.0
+      },
+      "Pipe Type": {
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "n_unique": 1,
+        "sample_values": [
+          "E.R. WELD"
+        ]
+      },
+      "Pipe Diameter (O.D.) \n[in.]": {
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 24.0,
+        "std": 0.0,
+        "min": 24.0,
+        "max": 24.0
+      },
+      "Pdesign [PSI]": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "mean": 1357.1048347028477,
+        "std": 82.87538133694173,
+        "min": 1341.6,
+        "max": 1800.0
+      },
+      "Mod B31G Psafe \n[PSI]": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 1452.8033383915024,
+        "std": 98.83025869839516,
+        "min": 748.9,
+        "max": 2067.7
+      },
+      "Mod B31G Pburst [PSI]": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 2017.781525037936,
+        "std": 137.2629907101621,
+        "min": 1040.2,
+        "max": 2871.9
+      },
+      "Mod B31G Psafe Pressure with Tolerance\n[PSI]": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 1366.6542488619118,
+        "std": 142.6635840879675,
+        "min": 551.7,
+        "max": 2043.7
+      },
+      "Mod B31G Pburst Pressure with Tolerance\n[PSI]": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 1898.130273141123,
+        "std": 198.14298335693746,
+        "min": 766.3,
+        "max": 2838.5
+      },
+      "Effective Area Psafe [PSI]": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 1455.0253034901366,
+        "std": 78.23959829200669,
+        "min": 1014.2,
+        "max": 2059.5
+      },
+      "Effective Area Pburst [PSI]": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 2020.869157814871,
+        "std": 108.66629488587546,
+        "min": 1408.6,
+        "max": 2860.4
+      },
+      "ERF": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 0.7094943095599392,
+        "std": 0.0581637448930046,
+        "min": 0.496,
+        "max": 1.369
+      },
+      "RPR": {
+        "dtype": "float64",
+        "missing_count": 2597,
+        "missing_pct": 0.4962736480030575,
+        "mean": 1.081408952959029,
+        "std": 0.07020671334801959,
+        "min": 0.562,
+        "max": 1.153
+      },
+      "Length Tolerance [in]": {
+        "dtype": "float64",
+        "missing_count": 2670,
+        "missing_pct": 0.5102235811198166,
+        "mean": 0.9566913772922356,
+        "std": 0.1268619989426975,
+        "min": 0.4,
+        "max": 1.2
+      },
+      "Width Tolerance [in]": {
+        "dtype": "float64",
+        "missing_count": 2672,
+        "missing_pct": 0.5106057710682209,
+        "mean": 1.1959390862944161,
+        "std": 0.03971463883848204,
+        "min": 1.0,
+        "max": 1.4
+      }
+    },
+    "memory_usage_mb": 3.926
+  }
+}

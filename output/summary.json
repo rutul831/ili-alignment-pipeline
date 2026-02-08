@@ -1,0 +1,71 @@
+{
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-02-07T15:18:20.865591",
+  "configuration": {
+    "run1_year": "2015",
+    "run2_year": "2022",
+    "delta_years": 7.0,
+    "ref_match_window_ft": 50.0,
+    "dist_tol_ft": 10.0,
+    "clock_tol_deg": 30.0,
+    "joint_tol": 1,
+    "min_match_score": 0.6,
+    "min_score_margin": 0.1
+  },
+  "input_counts": {
+    "run1_total_rows": 3678,
+    "run2_total_rows": 5233,
+    "run1_anomalies": 1774,
+    "run2_anomalies": 2972
+  },
+  "reference_matching": {
+    "n_anchors": 677,
+    "avg_anchor_quality": 0.601613589364857
+  },
+  "correction_statistics": {
+    "n_anchors": 677,
+    "mean_correction_ft": -0.2170807835232476,
+    "std_correction_ft": 39.020896217219416,
+    "min_correction_ft": -472.82186957720114,
+    "max_correction_ft": 49.63979142285825
+  },
+  "matching_results": {
+    "matched_count": 23,
+    "new_count": 2945,
+    "missing_count": 1747,
+    "uncertain_count": 4,
+    "match_rate_run2": 0.007738896366083445,
+    "match_rate_run1": 0.012965050732807215
+  },
+  "score_statistics": {
+    "mean_score": 0.8183803529437054,
+    "min_score": 0.6370359708297018,
+    "max_score": 0.9646016865184726
+  },
+  "growth_statistics": {
+    "depth_rate_mean": 0.5714285714285714,
+    "depth_rate_std": 0.7448026472176451,
+    "depth_rate_min": -0.5714285714285714,
+    "depth_rate_max": 2.142857142857143,
+    "depth_rate_count": 23,
+    "depth_growing_count": 16,
+    "depth_shrinking_count": 6,
+    "depth_stable_count": 1,
+    "length_rate_mean": 0.80111801242236,
+    "length_rate_std": 2.0972533923115906,
+    "length_rate_min": -0.0142857142857143,
+    "length_rate_max": 10.308571428571428,
+    "length_rate_count": 23,
+    "length_growing_count": 22,
+    "length_shrinking_count": 1,
+    "length_stable_count": 0,
+    "width_rate_mean": 0.255527950310559,
+    "width_rate_std": 0.5108095550679939,
+    "width_rate_min": -0.17,
+    "width_rate_max": 2.271428571428572,
+    "width_rate_count": 23,
+    "width_growing_count": 20,
+    "width_shrinking_count": 3,
+    "width_stable_count": 0
+  }
+}

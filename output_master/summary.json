@@ -1,0 +1,97 @@
+{
+  "pipeline_version": "0.2.0",
+  "technique": "master",
+  "generated_at": "2026-02-07T18:30:47.055890",
+  "source_year": "2015",
+  "master_year": "2022",
+  "delta_years": 7.0,
+  "weld_matching": {
+    "n_matches": 1534,
+    "mean_residual_ft": 11.271579530638743,
+    "std_residual_ft": 7.575111852021976,
+    "max_residual_ft": 29.90900000000147,
+    "mean_quality": 0.4585319035202107,
+    "joint_match_rate": 0.20990873533246415
+  },
+  "warping": {
+    "n_weld_spans": 1533,
+    "mean_correction_ft": 4.935830008272619,
+    "std_correction_ft": 14.359787548536502,
+    "min_correction_ft": -19.762000000002445,
+    "max_correction_ft": 182.73913148141582,
+    "span_details": [
+      {
+        "span_idx": 0,
+        "source_span_ft": 10.139999999999997,
+        "master_span_ft": 10.788,
+        "stretch_factor": 1.0639053254437874
+      },
+      {
+        "span_idx": 1,
+        "source_span_ft": 14.89,
+        "master_span_ft": 15.295000000000002,
+        "stretch_factor": 1.0271994627266623
+      },
+      {
+        "span_idx": 2,
+        "source_span_ft": 40.34,
+        "master_span_ft": 40.026,
+        "stretch_factor": 0.9922161626177491
+      },
+      {
+        "span_idx": 3,
+        "source_span_ft": 9.269999999999996,
+        "master_span_ft": 9.766999999999996,
+        "stretch_factor": 1.05361380798274
+      },
+      {
+        "span_idx": 4,
+        "source_span_ft": 8.189999999999998,
+        "master_span_ft": 8.104,
+        "stretch_factor": 0.9894993894993896
+      },
+      {
+        "span_idx": 5,
+        "source_span_ft": 17.36,
+        "master_span_ft": 16.984999999999985,
+        "stretch_factor": 0.9783986175115199
+      },
+      {
+        "span_idx": 6,
+        "source_span_ft": 15.140000000000015,
+        "master_span_ft": 15.289000000000016,
+        "stretch_factor": 1.0098414795244386
+      },
+      {
+        "span_idx": 7,
+        "source_span_ft": 31.609999999999985,
+        "master_span_ft": 31.62700000000001,
+        "stretch_factor": 1.0005378044922502
+      },
+      {
+        "span_idx": 8,
+        "source_span_ft": 40.06999999999999,
+        "master_span_ft": 40.101999999999975,
+        "stretch_factor": 1.0007986024457196
+      },
+      {
+        "span_idx": 9,
+        "source_span_ft": 40.160000000000025,
+        "master_span_ft": 40.049000000000035,
+        "stretch_factor": 0.9972360557768927
+      }
+    ]
+  },
+  "matching_results": {
+    "matched_count": 839,
+    "new_count": 873,
+    "missing_count": 2071,
+    "uncertain_count": 62
+  },
+  "config": {
+    "weld_match_window_ft": 30.0,
+    "within_joint_dist_gate_ft": 5.0,
+    "clock_gate_deg": 30.0,
+    "require_id_od_match": true
+  }
+}
